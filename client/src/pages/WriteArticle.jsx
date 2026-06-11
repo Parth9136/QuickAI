@@ -6,6 +6,6 @@ const WriteArticle = () => {
       <h1>Write Article</h1>
     </div>
   );
-} 
+};
 
 export default WriteArticle;

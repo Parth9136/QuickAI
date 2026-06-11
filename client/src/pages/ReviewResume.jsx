@@ -6,6 +6,6 @@ const ReviewResume = () => {
       <h1>Review Resume</h1>
     </div>
   );
-} 
+};
 
 export default ReviewResume;

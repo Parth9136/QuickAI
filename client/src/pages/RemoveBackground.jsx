@@ -6,6 +6,6 @@ const RemoveBackground = () => {
       <h1>Remove Background</h1>
     </div>
   );
-} 
+};
 
 export default RemoveBackground;

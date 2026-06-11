@@ -1,11 +1,11 @@
-import React from 'react';
+import React from "react";
 
 const GenerateImages = () => {
   return (
-    <div> 
+    <div>
       <h1>Generate Images</h1>
     </div>
-  )
-} 
+  );
+};
 
-export default GenerateImages
+export default GenerateImages;
